@@ -5,7 +5,7 @@ st.title("VWorld API 연결 테스트")
 
 # VWorld 인증키
 api_key = st.text_input(
-    "VWorld API Key",
+    "VWorld API Key 52E81169-9BCC-4214-9C27-3C38093F4356",
     type="password"
 )
 
